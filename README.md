@@ -3,7 +3,7 @@
 This is my CodeAlpha Web Development Internship task.
 
 ## Project Name
-ChronoPass - Smart Age Calculator
+AgeLens - Smart Age Calculator
 
 ## Features
 - Calculates age in years, months, and days
@@ -20,4 +20,4 @@ ChronoPass - Smart Age Calculator
 - JavaScript
 
 ## Author
-Your Name
+Elham Ghorbanzade
